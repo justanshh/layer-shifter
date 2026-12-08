@@ -109,4 +109,4 @@ Copyright (c) 2026 justanshh. All rights reserved. The script is published for v
 
 ## Support
 
-- Bugs and feature requests: [GitHub Issues](https://github.com/justanshh/layer-shifter-public/issues)
+- Bugs and feature requests: [GitHub Issues](https://github.com/justanshh/layer-shifter/issues)
