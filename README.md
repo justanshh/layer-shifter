@@ -101,6 +101,10 @@ They only appear in **Shift Properties** mode.
 **Text is cut off in a narrow panel.**
 Widen the panel; the layout recalculates on resize.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
 **Proprietary** - see [LICENSE.md](LICENSE.md).
@@ -110,3 +114,5 @@ Copyright (c) 2026 justanshh. All rights reserved. The script is published for v
 ## Support
 
 - Bugs and feature requests: [GitHub Issues](https://github.com/justanshh/layer-shifter/issues)
+- Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md)
+- Security reports: see [SECURITY.md](SECURITY.md)
